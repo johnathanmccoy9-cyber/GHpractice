@@ -1,7 +1,7 @@
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("I love my dog Boomer!");
+        System.out.println("Boomer is the best dog ever!");
     }
 
 }
